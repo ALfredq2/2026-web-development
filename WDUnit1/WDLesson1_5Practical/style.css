@@ -17,6 +17,21 @@ div, span{
     border:5px solid yellow;
     background-color:skyblue;
 }
+#hyperlink{
+    border:5px solid yellowgreen;
+    background-color:orangered;   
+}
+#link{
+    border:5px solid pink;
+    background-color:violet;   
+}
+#image{
+    color:blue;
+    Font-size:40pt;
+    Font-style:italic;
+    font-weight:bold;
+    font-family:Georgia;
+}
 #links{
     color:magenta;
     Font-size:40pt;
